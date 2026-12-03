@@ -1404,6 +1404,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Comment: wrong footprint\nOn footprint pin TIP is \nswitched places with sleeve!\n"
+		(exclude_from_sim no)
+		(at 89.154 110.744 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4417c294-9082-40a5-a9fc-bed74d563ab2")
+	)
 	(junction
 		(at 185.42 91.44)
 		(diameter 0)
