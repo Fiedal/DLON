@@ -32,9 +32,12 @@
 
 /* USER CODE END 1 */
 
-/** Configure pins
-     PA2   ------> USART2_TX
-     PA3   ------> USART2_RX
+/** Configure pins as
+        * Analog
+        * Input
+        * Output
+        * EVENT_OUT
+        * EXTI
 */
 void MX_GPIO_Init(void)
 {
@@ -43,39 +46,27 @@ void MX_GPIO_Init(void)
 
   /* GPIO Ports Clock Enable */
   __HAL_RCC_GPIOC_CLK_ENABLE();
-  __HAL_RCC_GPIOH_CLK_ENABLE();
   __HAL_RCC_GPIOA_CLK_ENABLE();
   __HAL_RCC_GPIOB_CLK_ENABLE();
 
   /*Configure GPIO pin Output Level */
-  HAL_GPIO_WritePin(GPIOC, BIN2_BRD_Pin|BIN1_BRD_Pin|AIN2_BRD_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(GPIOC, BIN1_BRD_Pin|AIN2_BRD_Pin|BIN2_BRD_Pin, GPIO_PIN_RESET);
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(AIN1_BRD_GPIO_Port, AIN1_BRD_Pin, GPIO_PIN_RESET);
 
   /*Configure GPIO pin Output Level */
-  HAL_GPIO_WritePin(GPIOB, STBY_BRD_Pin|CE_RADIO_Pin|CSN_RADIO_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(GPIOB, STBY_BRD_Pin|CE_RADIO_Pin, GPIO_PIN_RESET);
 
-  /*Configure GPIO pins : BIN2_BRD_Pin BIN1_BRD_Pin AIN2_BRD_Pin */
-  GPIO_InitStruct.Pin = BIN2_BRD_Pin|BIN1_BRD_Pin|AIN2_BRD_Pin;
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(CSN_RADIO_GPIO_Port, CSN_RADIO_Pin, GPIO_PIN_SET);
+
+  /*Configure GPIO pins : BIN1_BRD_Pin AIN2_BRD_Pin BIN2_BRD_Pin */
+  GPIO_InitStruct.Pin = BIN1_BRD_Pin|AIN2_BRD_Pin|BIN2_BRD_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
-
-  /*Configure GPIO pin : IT_RADIO_Pin */
-  GPIO_InitStruct.Pin = IT_RADIO_Pin;
-  GPIO_InitStruct.Mode = GPIO_MODE_IT_FALLING;
-  GPIO_InitStruct.Pull = GPIO_PULLUP;
-  HAL_GPIO_Init(IT_RADIO_GPIO_Port, &GPIO_InitStruct);
-
-  /*Configure GPIO pins : USART_TX_Pin USART_RX_Pin */
-  GPIO_InitStruct.Pin = USART_TX_Pin|USART_RX_Pin;
-  GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
-  GPIO_InitStruct.Pull = GPIO_NOPULL;
-  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
-  GPIO_InitStruct.Alternate = GPIO_AF7_USART2;
-  HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
 
   /*Configure GPIO pin : AIN1_BRD_Pin */
   GPIO_InitStruct.Pin = AIN1_BRD_Pin;
@@ -91,9 +82,15 @@ void MX_GPIO_Init(void)
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
 
+  /*Configure GPIO pin : IT_RADIO_Pin */
+  GPIO_InitStruct.Pin = IT_RADIO_Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_IT_FALLING;
+  GPIO_InitStruct.Pull = GPIO_PULLUP;
+  HAL_GPIO_Init(IT_RADIO_GPIO_Port, &GPIO_InitStruct);
+
   /* EXTI interrupt init*/
-  HAL_NVIC_SetPriority(EXTI0_IRQn, 0, 0);
-  HAL_NVIC_EnableIRQ(EXTI0_IRQn);
+  HAL_NVIC_SetPriority(EXTI15_10_IRQn, 2, 0);
+  HAL_NVIC_EnableIRQ(EXTI15_10_IRQn);
 
 }
 

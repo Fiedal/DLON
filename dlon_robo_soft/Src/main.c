@@ -24,7 +24,13 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include <stdio.h>
+#include "nrf.h"
+#include "motors_controller.h"
 
+#ifdef DEBUG
+#include "debug.h"
+#endif // DEBUG
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -92,8 +98,10 @@ int main(void)
   MX_SPI2_Init();
   MX_TIM2_Init();
   /* USER CODE BEGIN 2 */
-  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_1);
-  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2);
+
+  uint8_t nrf_init_ok = nrf_rx_init();
+  vec2_t v;
+
   /* USER CODE END 2 */
 
   /* Initialize leds */
@@ -106,47 +114,13 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-	if (HAL_GPIO_ReadPin(USER_BUTTON_GPIO_PORT, USER_BUTTON_PIN) == GPIO_PIN_RESET)
-	{
-		HAL_GPIO_WritePin(STBY_BRD_GPIO_Port, STBY_BRD_Pin, GPIO_PIN_SET);
-
-		// Jazda do przodu
-		HAL_GPIO_WritePin(AIN1_BRD_GPIO_Port, AIN1_BRD_Pin, GPIO_PIN_SET);
-		HAL_GPIO_WritePin(AIN2_BRD_GPIO_Port, AIN2_BRD_Pin, GPIO_PIN_RESET);
-		HAL_GPIO_WritePin(BIN1_BRD_GPIO_Port, BIN1_BRD_Pin, GPIO_PIN_SET);
-		HAL_GPIO_WritePin(BIN2_BRD_GPIO_Port, BIN2_BRD_Pin, GPIO_PIN_RESET);
-
-		// Ustawienie PWM na 40%
-		__HAL_TIM_SET_COMPARE(&htim2, TIM_CHANNEL_1, 400);
-		__HAL_TIM_SET_COMPARE(&htim2, TIM_CHANNEL_2, 400);
-		HAL_Delay(2000);
-
-		// Jazda do tyłu
-		HAL_GPIO_WritePin(AIN1_BRD_GPIO_Port, AIN1_BRD_Pin, GPIO_PIN_RESET);
-		HAL_GPIO_WritePin(AIN2_BRD_GPIO_Port, AIN2_BRD_Pin, GPIO_PIN_SET);
-	    HAL_GPIO_WritePin(BIN1_BRD_GPIO_Port, BIN1_BRD_Pin, GPIO_PIN_RESET);
-	    HAL_GPIO_WritePin(BIN2_BRD_GPIO_Port, BIN2_BRD_Pin, GPIO_PIN_SET);
-	    HAL_Delay(2000);
-
-	    // Obrócenie w pierwszą stronę
-		HAL_GPIO_WritePin(AIN1_BRD_GPIO_Port, AIN1_BRD_Pin, GPIO_PIN_SET);
-		HAL_GPIO_WritePin(AIN2_BRD_GPIO_Port, AIN2_BRD_Pin, GPIO_PIN_RESET);
-	    HAL_GPIO_WritePin(BIN1_BRD_GPIO_Port, BIN1_BRD_Pin, GPIO_PIN_RESET);
-	    HAL_GPIO_WritePin(BIN2_BRD_GPIO_Port, BIN2_BRD_Pin, GPIO_PIN_RESET);
-	    HAL_Delay(2000);
-
-	    // Obrócenie w drugą stronę
-		HAL_GPIO_WritePin(AIN1_BRD_GPIO_Port, AIN1_BRD_Pin, GPIO_PIN_RESET);
-		HAL_GPIO_WritePin(AIN2_BRD_GPIO_Port, AIN2_BRD_Pin, GPIO_PIN_RESET);
-	    HAL_GPIO_WritePin(BIN1_BRD_GPIO_Port, BIN1_BRD_Pin, GPIO_PIN_SET);
-	    HAL_GPIO_WritePin(BIN2_BRD_GPIO_Port, BIN2_BRD_Pin, GPIO_PIN_RESET);
-	    HAL_Delay(2000);
-
-	    // Stop
-	    __HAL_TIM_SET_COMPARE(&htim2, TIM_CHANNEL_1, 400);
-	    __HAL_TIM_SET_COMPARE(&htim2, TIM_CHANNEL_2, 400);
-	    HAL_GPIO_WritePin(STBY_BRD_GPIO_Port, STBY_BRD_Pin, GPIO_PIN_RESET);
+	if (nrf_init_ok && nrf_irq_take()) {
+	#ifdef DEBUG
+		debug_nrf_loop(&v);
+	#endif
 	}
+
+	motors_test_sequence();
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -221,6 +195,7 @@ void Error_Handler(void)
   /* USER CODE BEGIN Error_Handler_Debug */
   /* User can add his own implementation to report the HAL error return state */
   __disable_irq();
+  HAL_GPIO_WritePin(LED2_GPIO_PORT, LED2_PIN, GPIO_PIN_SET);
   while (1)
   {
   }

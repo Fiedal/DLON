@@ -85,3 +85,4 @@ STM32CubeMX.log
 .log
 *.launch.bak
 *.launch
+*.sfrview.prefs

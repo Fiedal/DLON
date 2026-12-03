@@ -59,11 +59,6 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define BIN2_BRD_Pin GPIO_PIN_15
-#define BIN2_BRD_GPIO_Port GPIOC
-#define IT_RADIO_Pin GPIO_PIN_0
-#define IT_RADIO_GPIO_Port GPIOH
-#define IT_RADIO_EXTI_IRQn EXTI0_IRQn
 #define BIN1_BRD_Pin GPIO_PIN_0
 #define BIN1_BRD_GPIO_Port GPIOC
 #define AIN2_BRD_Pin GPIO_PIN_1
@@ -72,15 +67,11 @@ void Error_Handler(void);
 #define PWM1_GPIO_Port GPIOA
 #define PWM2_Pin GPIO_PIN_1
 #define PWM2_GPIO_Port GPIOA
-#define USART_TX_Pin GPIO_PIN_2
-#define USART_TX_GPIO_Port GPIOA
-#define USART_RX_Pin GPIO_PIN_3
-#define USART_RX_GPIO_Port GPIOA
 #define AIN1_BRD_Pin GPIO_PIN_4
 #define AIN1_BRD_GPIO_Port GPIOA
 #define STBY_BRD_Pin GPIO_PIN_0
 #define STBY_BRD_GPIO_Port GPIOB
-#define SPI_SCK_Pin GPIO_PIN_10
+#define SPI_SCK_Pin GPIO_PIN_13
 #define SPI_SCK_GPIO_Port GPIOB
 #define SPI_MISO_Pin GPIO_PIN_14
 #define SPI_MISO_GPIO_Port GPIOB
@@ -90,6 +81,11 @@ void Error_Handler(void);
 #define TMS_GPIO_Port GPIOA
 #define TCK_Pin GPIO_PIN_14
 #define TCK_GPIO_Port GPIOA
+#define IT_RADIO_Pin GPIO_PIN_10
+#define IT_RADIO_GPIO_Port GPIOC
+#define IT_RADIO_EXTI_IRQn EXTI15_10_IRQn
+#define BIN2_BRD_Pin GPIO_PIN_11
+#define BIN2_BRD_GPIO_Port GPIOC
 #define SWO_Pin GPIO_PIN_3
 #define SWO_GPIO_Port GPIOB
 #define CE_RADIO_Pin GPIO_PIN_4
