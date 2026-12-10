@@ -3,7 +3,12 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "c762a2a3-0920-47a9-b6a2-3ae13564e773")
-	(paper "A4")
+	(paper "A5")
+	(title_block
+		(title "DŁOŃ Eletronics - Nucleo")
+		(date "2026-12-10")
+		(rev "1.01")
+	)
 	(lib_symbols
 		(symbol "NUCLEO-F446RE:NUCLEO-F446RE"
 			(pin_names
@@ -2579,206 +2584,218 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Pin connection of Nucleo board"
+		(exclude_from_sim no)
+		(at 114.3 107.188 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 1.905 1.905)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "60434d76-da83-45be-943a-4648bb09f728")
+	)
 	(junction
-		(at 194.31 130.81)
+		(at 139.7 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08e034a0-521e-4417-b83b-acd07783e305")
 	)
 	(junction
-		(at 129.54 50.8)
+		(at 77.47 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1aa13d22-08e8-4503-90a4-63b8161ff9bc")
 	)
 	(junction
-		(at 132.08 58.42)
+		(at 80.01 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29120bf1-0234-425d-b9a9-35cddd987222")
 	)
 	(no_connect
-		(at 191.77 67.31)
+		(at 137.16 31.75)
 		(uuid "03458caa-32cd-401a-8b01-b7df410cfe4b")
 	)
 	(no_connect
-		(at 156.21 72.39)
+		(at 101.6 36.83)
 		(uuid "06221a3a-18be-4d6f-9b3d-a94387b43a25")
 	)
 	(no_connect
-		(at 127 77.47)
+		(at 74.93 53.34)
 		(uuid "0a295d60-dc33-4d10-ba4e-ace2e0d79288")
 	)
 	(no_connect
-		(at 191.77 64.77)
+		(at 137.16 29.21)
 		(uuid "17a655a0-f504-4dcb-b376-d186ba7b463f")
 	)
 	(no_connect
-		(at 81.28 102.87)
+		(at 29.21 78.74)
 		(uuid "29244cb3-83bf-4bc4-a060-49463a82439b")
 	)
 	(no_connect
-		(at 81.28 130.81)
+		(at 29.21 106.68)
 		(uuid "2c2000ae-5eed-40a4-a808-651601ab7353")
 	)
 	(no_connect
-		(at 191.77 74.93)
+		(at 137.16 39.37)
 		(uuid "2e266597-1cd6-471d-abb5-6c9f24c5fbca")
 	)
 	(no_connect
-		(at 127 67.31)
+		(at 74.93 43.18)
 		(uuid "310a764d-099b-47e4-b9b5-65e65eb3b2bc")
 	)
 	(no_connect
-		(at 156.21 107.95)
+		(at 101.6 72.39)
 		(uuid "3727f537-b139-4cb1-a485-20da00331307")
 	)
 	(no_connect
-		(at 191.77 72.39)
+		(at 137.16 36.83)
 		(uuid "3c4dcf1c-b217-4198-a2c4-f17408bc8a43")
 	)
 	(no_connect
-		(at 191.77 77.47)
+		(at 137.16 41.91)
 		(uuid "3c6d4b07-3653-4353-8752-dbb2997ce2f2")
 	)
 	(no_connect
-		(at 127 85.09)
+		(at 74.93 60.96)
 		(uuid "3c7f0247-58f9-49d6-9bfc-5ec92328142d")
 	)
 	(no_connect
-		(at 81.28 115.57)
+		(at 29.21 91.44)
 		(uuid "3dd6e8b5-5387-4860-8a8d-49623f5aad9b")
 	)
 	(no_connect
-		(at 81.28 125.73)
+		(at 29.21 101.6)
 		(uuid "4e96f504-3696-43d1-a7f7-4c6443974c10")
 	)
 	(no_connect
-		(at 156.21 85.09)
+		(at 101.6 49.53)
 		(uuid "4ececbbc-63a0-4cdf-8cda-e3aef7e52911")
 	)
 	(no_connect
-		(at 127 74.93)
+		(at 74.93 50.8)
 		(uuid "5ce579a2-2434-4269-8997-5165fe2bc15b")
 	)
 	(no_connect
-		(at 81.28 92.71)
+		(at 29.21 68.58)
 		(uuid "65369914-8bd8-4dea-b544-95f1475006ba")
 	)
 	(no_connect
-		(at 156.21 82.55)
+		(at 101.6 46.99)
 		(uuid "65b12690-fd6c-4674-9b11-55b21745713b")
 	)
 	(no_connect
-		(at 81.28 128.27)
+		(at 29.21 104.14)
 		(uuid "68673600-5587-404a-b1b5-125017c7ff12")
 	)
 	(no_connect
-		(at 81.28 95.25)
+		(at 29.21 71.12)
 		(uuid "688cf06a-ef8c-4ca1-b78a-b62922ec85e5")
 	)
 	(no_connect
-		(at 156.21 110.49)
+		(at 101.6 74.93)
 		(uuid "728474ba-2537-444b-a45a-8c9e8275365e")
 	)
 	(no_connect
-		(at 156.21 115.57)
+		(at 101.6 80.01)
 		(uuid "7861f61f-eb54-48f4-b54b-0d8e98f6b7ad")
 	)
 	(no_connect
-		(at 81.28 74.93)
+		(at 29.21 50.8)
 		(uuid "82a02c11-1be4-4eaf-8227-dfb5db4b9e5d")
 	)
 	(no_connect
-		(at 156.21 87.63)
+		(at 101.6 52.07)
 		(uuid "88005eed-3c3f-4f87-96ee-a54efe15b851")
 	)
 	(no_connect
-		(at 127 69.85)
+		(at 74.93 45.72)
 		(uuid "8cef96f5-b124-411d-b1c4-e80cbde4f23f")
 	)
 	(no_connect
-		(at 156.21 80.01)
+		(at 101.6 44.45)
 		(uuid "986fa713-6e94-4e6d-8769-ca633c6053c3")
 	)
 	(no_connect
-		(at 156.21 69.85)
+		(at 101.6 34.29)
 		(uuid "9de2854b-538a-4457-af8e-a5a2143e4039")
 	)
 	(no_connect
-		(at 156.21 95.25)
+		(at 101.6 59.69)
 		(uuid "a21f7fbf-59bf-4082-9f8e-f12e5c4d4bd5")
 	)
 	(no_connect
-		(at 81.28 90.17)
+		(at 29.21 66.04)
 		(uuid "a777d35b-e38e-4894-b041-cf4ffa4d5a4d")
 	)
 	(no_connect
-		(at 156.21 74.93)
+		(at 101.6 39.37)
 		(uuid "a99d786d-faeb-46fe-8c82-34388f4833ef")
 	)
 	(no_connect
-		(at 81.28 113.03)
+		(at 29.21 88.9)
 		(uuid "b8fccab9-82cd-40bf-bb96-330a3c6adacb")
 	)
 	(no_connect
-		(at 156.21 92.71)
+		(at 101.6 57.15)
 		(uuid "b9350b18-9428-4712-b8df-693d31617400")
 	)
 	(no_connect
-		(at 191.77 57.15)
+		(at 137.16 21.59)
 		(uuid "ba18c062-861f-48ec-803f-896acca418ed")
 	)
 	(no_connect
-		(at 81.28 123.19)
+		(at 29.21 99.06)
 		(uuid "baaca5c1-7afd-4372-9a43-76d3331e7ee3")
 	)
 	(no_connect
-		(at 191.77 69.85)
+		(at 137.16 34.29)
 		(uuid "c69b2c21-46af-4fd8-8041-3cd3ce75322c")
 	)
 	(no_connect
-		(at 156.21 67.31)
+		(at 101.6 31.75)
 		(uuid "d0ec6d86-0ad0-4a76-a47b-63049e060bb5")
 	)
 	(no_connect
-		(at 156.21 113.03)
+		(at 101.6 77.47)
 		(uuid "d1d8fdb1-77cf-4e19-86f2-96a005a68a52")
 	)
 	(no_connect
-		(at 81.28 77.47)
+		(at 29.21 53.34)
 		(uuid "d6f25f73-8ab8-4938-9b88-c3ef93631f06")
 	)
 	(no_connect
-		(at 156.21 77.47)
+		(at 101.6 41.91)
 		(uuid "d7a0223c-ec3f-45be-bb25-9dac595ecd93")
 	)
 	(no_connect
-		(at 191.77 59.69)
+		(at 137.16 24.13)
 		(uuid "dcbcf368-9ecd-409d-9570-95742e20eccb")
 	)
 	(no_connect
-		(at 156.21 97.79)
+		(at 101.6 62.23)
 		(uuid "eab4df9c-51d2-44f6-8ced-f54d06066c64")
 	)
 	(no_connect
-		(at 127 64.77)
+		(at 74.93 40.64)
 		(uuid "f0c19608-a939-4ca2-9ef1-ff23b7ebefdb")
 	)
 	(no_connect
-		(at 156.21 64.77)
+		(at 101.6 29.21)
 		(uuid "f9b96b01-bc39-4b3d-89a6-9621bafde893")
 	)
 	(no_connect
-		(at 127 82.55)
+		(at 74.93 58.42)
 		(uuid "f9d0b689-c2cd-4c89-8da2-a3e671174fa1")
 	)
 	(no_connect
-		(at 156.21 105.41)
+		(at 101.6 69.85)
 		(uuid "fe718182-15e7-430b-84d5-d04c48c3be15")
 	)
 	(bus_entry
-		(at 158.75 38.1)
+		(at 175.26 67.31)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2787,7 +2804,7 @@
 		(uuid "010c29c5-4c50-4151-b6bd-9cf1552c91d2")
 	)
 	(bus_entry
-		(at 133.35 27.94)
+		(at 149.86 57.15)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2796,7 +2813,7 @@
 		(uuid "17beb804-c06f-44ab-b11e-d9448a7c8a72")
 	)
 	(bus_entry
-		(at 133.35 25.4)
+		(at 149.86 54.61)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2805,7 +2822,7 @@
 		(uuid "2ac09b82-096d-4303-9ac4-711ebc813701")
 	)
 	(bus_entry
-		(at 133.35 33.02)
+		(at 149.86 62.23)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2814,7 +2831,7 @@
 		(uuid "51c2724a-ff58-4e1e-bee0-93d9f43d5821")
 	)
 	(bus_entry
-		(at 158.75 40.64)
+		(at 175.26 69.85)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2823,7 +2840,7 @@
 		(uuid "56f5731a-09d8-4362-bdfe-9fe598b7b089")
 	)
 	(bus_entry
-		(at 158.75 30.48)
+		(at 175.26 59.69)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2832,7 +2849,7 @@
 		(uuid "59fef335-559f-4c2b-ad16-92ff4de3ca4b")
 	)
 	(bus_entry
-		(at 158.75 33.02)
+		(at 175.26 62.23)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2841,7 +2858,7 @@
 		(uuid "62917b8b-5a93-4422-b2ea-5a25b6ac8beb")
 	)
 	(bus_entry
-		(at 158.75 35.56)
+		(at 175.26 64.77)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2850,7 +2867,7 @@
 		(uuid "65fe23d8-65bd-4702-b73a-8ffb279d90b4")
 	)
 	(bus_entry
-		(at 158.75 25.4)
+		(at 175.26 54.61)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2859,7 +2876,7 @@
 		(uuid "6b88bb34-cf23-4b57-a5c7-e542e731220a")
 	)
 	(bus_entry
-		(at 133.35 38.1)
+		(at 149.86 67.31)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2868,7 +2885,7 @@
 		(uuid "8b1b92a0-8131-40f4-83f2-4353a955d824")
 	)
 	(bus_entry
-		(at 158.75 27.94)
+		(at 175.26 57.15)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2877,7 +2894,7 @@
 		(uuid "d2b6ec21-f6e7-4a05-890d-df984a41cf53")
 	)
 	(bus_entry
-		(at 133.35 30.48)
+		(at 149.86 59.69)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2886,7 +2903,7 @@
 		(uuid "ddb2a3ae-55d4-4e75-a7ae-e91a5cc32569")
 	)
 	(bus_entry
-		(at 133.35 35.56)
+		(at 149.86 64.77)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -2896,7 +2913,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 57.15) (xy 129.54 57.15)
+			(xy 74.93 33.02) (xy 77.47 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2906,7 +2923,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 40.64) (xy 156.21 40.64)
+			(xy 166.37 69.85) (xy 172.72 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2916,7 +2933,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 138.43) (xy 129.54 135.89)
+			(xy 77.47 114.3) (xy 77.47 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2926,7 +2943,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 118.11) (xy 156.21 118.11)
+			(xy 97.79 82.55) (xy 101.6 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2936,7 +2953,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 40.64) (xy 130.81 40.64)
+			(xy 140.97 69.85) (xy 147.32 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2946,7 +2963,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 30.48) (xy 156.21 30.48)
+			(xy 166.37 59.69) (xy 172.72 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2956,7 +2973,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 135.89) (xy 127 135.89)
+			(xy 77.47 111.76) (xy 74.93 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2966,7 +2983,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 38.1) (xy 156.21 38.1)
+			(xy 166.37 67.31) (xy 172.72 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2976,7 +2993,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 62.23) (xy 130.81 62.23)
+			(xy 74.93 38.1) (xy 78.74 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2986,7 +3003,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 128.27) (xy 194.31 130.81)
+			(xy 139.7 92.71) (xy 139.7 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2996,7 +3013,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 120.65) (xy 156.21 120.65)
+			(xy 97.79 85.09) (xy 101.6 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3006,7 +3023,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 59.69) (xy 132.08 59.69)
+			(xy 74.93 35.56) (xy 80.01 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3016,7 +3033,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 59.69) (xy 132.08 58.42)
+			(xy 80.01 35.56) (xy 80.01 34.29)
 		)
 		(stroke
 			(width 0)
@@ -3026,7 +3043,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 35.56) (xy 130.81 35.56)
+			(xy 140.97 64.77) (xy 147.32 64.77)
 		)
 		(stroke
 			(width 0)
@@ -3036,7 +3053,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 33.02) (xy 130.81 33.02)
+			(xy 140.97 62.23) (xy 147.32 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3046,7 +3063,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 85.09) (xy 81.28 85.09)
+			(xy 25.4 60.96) (xy 29.21 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3056,7 +3073,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 27.94) (xy 156.21 27.94)
+			(xy 166.37 57.15) (xy 172.72 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3066,7 +3083,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 35.56) (xy 156.21 35.56)
+			(xy 166.37 64.77) (xy 172.72 64.77)
 		)
 		(stroke
 			(width 0)
@@ -3076,7 +3093,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 87.63) (xy 81.28 87.63)
+			(xy 25.4 63.5) (xy 29.21 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3086,7 +3103,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 82.55) (xy 81.28 82.55)
+			(xy 25.4 58.42) (xy 29.21 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3096,7 +3113,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 118.11) (xy 81.28 118.11)
+			(xy 25.4 93.98) (xy 29.21 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3106,7 +3123,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 102.87) (xy 156.21 102.87)
+			(xy 97.79 67.31) (xy 101.6 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3116,7 +3133,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 120.65) (xy 81.28 120.65)
+			(xy 25.4 96.52) (xy 29.21 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3126,7 +3143,7 @@
 	)
 	(bus
 		(pts
-			(xy 158.75 24.13) (xy 158.75 40.64)
+			(xy 175.26 53.34) (xy 175.26 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3136,7 +3153,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 110.49) (xy 81.28 110.49)
+			(xy 25.4 86.36) (xy 29.21 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3146,7 +3163,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 128.27) (xy 194.31 128.27)
+			(xy 137.16 92.71) (xy 139.7 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3156,7 +3173,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 30.48) (xy 130.81 30.48)
+			(xy 140.97 59.69) (xy 147.32 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3166,7 +3183,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 38.1) (xy 130.81 38.1)
+			(xy 140.97 67.31) (xy 147.32 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3176,7 +3193,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 107.95) (xy 81.28 107.95)
+			(xy 25.4 83.82) (xy 29.21 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3186,7 +3203,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 43.18) (xy 156.21 43.18)
+			(xy 166.37 72.39) (xy 172.72 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3196,7 +3213,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 58.42) (xy 132.08 57.15)
+			(xy 80.01 34.29) (xy 80.01 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3206,7 +3223,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 100.33) (xy 81.28 100.33)
+			(xy 25.4 76.2) (xy 29.21 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3216,7 +3233,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 57.15) (xy 129.54 50.8)
+			(xy 77.47 33.02) (xy 77.47 26.67)
 		)
 		(stroke
 			(width 0)
@@ -3226,7 +3243,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 130.81) (xy 194.31 133.35)
+			(xy 139.7 95.25) (xy 139.7 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3236,7 +3253,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 130.81) (xy 194.31 130.81)
+			(xy 137.16 95.25) (xy 139.7 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3246,7 +3263,7 @@
 	)
 	(bus
 		(pts
-			(xy 133.35 24.13) (xy 133.35 38.1)
+			(xy 149.86 53.34) (xy 149.86 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3256,7 +3273,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 100.33) (xy 156.21 100.33)
+			(xy 97.79 64.77) (xy 101.6 64.77)
 		)
 		(stroke
 			(width 0)
@@ -3266,7 +3283,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 27.94) (xy 130.81 27.94)
+			(xy 140.97 57.15) (xy 147.32 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3276,7 +3293,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 50.8) (xy 129.54 49.53)
+			(xy 77.47 26.67) (xy 77.47 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3286,7 +3303,7 @@
 	)
 	(bus
 		(pts
-			(xy 135.89 24.13) (xy 133.35 24.13)
+			(xy 152.4 53.34) (xy 149.86 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3296,7 +3313,7 @@
 	)
 	(bus
 		(pts
-			(xy 161.29 24.13) (xy 158.75 24.13)
+			(xy 177.8 53.34) (xy 175.26 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3306,7 +3323,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 123.19) (xy 156.21 123.19)
+			(xy 97.79 87.63) (xy 101.6 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3316,7 +3333,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 33.02) (xy 156.21 33.02)
+			(xy 166.37 62.23) (xy 172.72 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3325,7 +3342,7 @@
 		(uuid "ffc27300-da14-46d6-8684-60854d2ef942")
 	)
 	(label "SCK"
-		(at 124.46 33.02 0)
+		(at 140.97 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3335,7 +3352,7 @@
 		(uuid "01cb1851-05a1-49df-b113-e86479fa5b72")
 	)
 	(label "MOSI"
-		(at 124.46 27.94 0)
+		(at 140.97 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3345,7 +3362,7 @@
 		(uuid "210b1c24-a1d7-4acf-8cfc-1bbb493b0a38")
 	)
 	(label "IRQ"
-		(at 124.46 40.64 0)
+		(at 140.97 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3355,7 +3372,7 @@
 		(uuid "4a6641e1-9213-4b75-8abd-d98c2df03e90")
 	)
 	(label "MISO"
-		(at 152.4 120.65 180)
+		(at 97.79 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3365,7 +3382,7 @@
 		(uuid "5089e51c-2281-4b15-b3aa-631e600d98b0")
 	)
 	(label "AIN1"
-		(at 77.47 87.63 180)
+		(at 25.4 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3375,7 +3392,7 @@
 		(uuid "51eff332-1063-4825-b9c3-6b38147c6595")
 	)
 	(label "MOSI"
-		(at 152.4 123.19 180)
+		(at 97.79 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3385,7 +3402,7 @@
 		(uuid "6337cc0c-8261-4889-a235-4581e14cb934")
 	)
 	(label "CE"
-		(at 152.4 100.33 180)
+		(at 97.79 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3395,7 +3412,7 @@
 		(uuid "70fbaffd-0c57-4561-b318-554164df3842")
 	)
 	(label "IRQ"
-		(at 77.47 120.65 180)
+		(at 25.4 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3405,7 +3422,7 @@
 		(uuid "730ad691-aff8-4b21-95ea-4a1fa87ad561")
 	)
 	(label "~CSN"
-		(at 124.46 35.56 0)
+		(at 140.97 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3415,7 +3432,7 @@
 		(uuid "739b8042-87c1-4809-a9f9-5427b485efe5")
 	)
 	(label "SCK"
-		(at 152.4 118.11 180)
+		(at 97.79 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3425,7 +3442,7 @@
 		(uuid "79f2c291-0cd4-4fd0-8f1e-7b8e0f94983d")
 	)
 	(label "STBY"
-		(at 149.86 43.18 0)
+		(at 166.37 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3435,7 +3452,7 @@
 		(uuid "7bbac66a-f8ee-4702-bfaa-a1905655be0f")
 	)
 	(label "BIN1"
-		(at 149.86 38.1 0)
+		(at 166.37 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3445,7 +3462,7 @@
 		(uuid "7f0a5f00-15e4-4273-b91a-a899d055d86e")
 	)
 	(label "BIN2"
-		(at 77.47 118.11 180)
+		(at 25.4 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3455,7 +3472,7 @@
 		(uuid "90df1036-2be1-4002-bff6-e358d82212af")
 	)
 	(label "AIN2"
-		(at 149.86 35.56 0)
+		(at 166.37 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3465,7 +3482,7 @@
 		(uuid "922a9360-8639-476e-bffc-e5d4f3ac2e3a")
 	)
 	(label "AIN1"
-		(at 149.86 33.02 0)
+		(at 166.37 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3475,7 +3492,7 @@
 		(uuid "95d68f6b-74e9-441b-a5b6-9827e8c8b9f9")
 	)
 	(label "PWMA"
-		(at 77.47 82.55 180)
+		(at 25.4 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3485,7 +3502,7 @@
 		(uuid "967dd0f6-2409-4c1a-b74a-b268bf0ee982")
 	)
 	(label "STBY"
-		(at 77.47 100.33 180)
+		(at 25.4 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3495,7 +3512,7 @@
 		(uuid "9cb9f976-06cb-4c63-8fea-eb8938afae66")
 	)
 	(label "BIN1"
-		(at 77.47 107.95 180)
+		(at 25.4 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3505,7 +3522,7 @@
 		(uuid "b6ba7c9d-9db9-4d24-8c49-ac1f1dcd3854")
 	)
 	(label "~CSN"
-		(at 152.4 102.87 180)
+		(at 97.79 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3515,7 +3532,7 @@
 		(uuid "bdb9c749-038f-4cf6-9a13-339b3417cbc0")
 	)
 	(label "PWMB"
-		(at 149.86 30.48 0)
+		(at 166.37 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3525,7 +3542,7 @@
 		(uuid "c5db2996-8c5f-48a1-9c69-6a4c2a0e8060")
 	)
 	(label "AIN2"
-		(at 77.47 110.49 180)
+		(at 25.4 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3535,7 +3552,7 @@
 		(uuid "cb6996f4-2851-4ef0-a8dc-179b25ee5d6b")
 	)
 	(label "CE"
-		(at 124.46 38.1 0)
+		(at 140.97 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3545,7 +3562,7 @@
 		(uuid "ce42a12c-5cd8-43d0-86ba-ae49b6f515b8")
 	)
 	(label "BIN2"
-		(at 149.86 40.64 0)
+		(at 166.37 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3555,7 +3572,7 @@
 		(uuid "d04035e0-74d4-4aed-b914-7512c646c52f")
 	)
 	(label "MISO"
-		(at 124.46 30.48 0)
+		(at 140.97 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3565,7 +3582,7 @@
 		(uuid "deb7bbf2-98b6-4304-967d-fe698fd15945")
 	)
 	(label "PWMA"
-		(at 149.86 27.94 0)
+		(at 166.37 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3575,7 +3592,7 @@
 		(uuid "f04cdcbc-b6c0-41ae-9518-9ab4c1234981")
 	)
 	(label "PWMB"
-		(at 77.47 85.09 180)
+		(at 25.4 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3586,7 +3603,7 @@
 	)
 	(hierarchical_label "{MotorsDrvBus}"
 		(shape input)
-		(at 161.29 24.13 0)
+		(at 177.8 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3597,7 +3614,7 @@
 	)
 	(hierarchical_label "{NrfBus}"
 		(shape input)
-		(at 135.89 24.13 0)
+		(at 152.4 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3608,7 +3625,7 @@
 	)
 	(hierarchical_label "5V_Nucleo"
 		(shape input)
-		(at 130.81 62.23 0)
+		(at 78.74 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3619,7 +3636,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 129.54 50.8 270)
+		(at 77.47 26.67 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3630,7 +3647,7 @@
 		(fields_autoplaced yes)
 		(uuid "05f52ea9-2426-44f1-8be6-f31763f5424e")
 		(property "Reference" "#FLG03"
-			(at 131.445 50.8 0)
+			(at 79.375 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3641,7 +3658,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 133.35 50.7999 90)
+			(at 81.28 26.6699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3652,7 +3669,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 50.8 0)
+			(at 77.47 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3663,7 +3680,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 50.8 0)
+			(at 77.47 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3674,7 +3691,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 129.54 50.8 0)
+			(at 77.47 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3698,7 +3715,7 @@
 	)
 	(symbol
 		(lib_id "NUCLEO-F446RE:NUCLEO-F446RE")
-		(at 104.14 95.25 0)
+		(at 52.07 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3709,7 +3726,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a4af7c5-774e-47fd-ba7c-e1b41b66c829")
 		(property "Reference" "U1"
-			(at 104.14 49.53 0)
+			(at 52.07 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3719,7 +3736,7 @@
 			)
 		)
 		(property "Value" "NUCLEO-F446RE"
-			(at 104.14 52.07 0)
+			(at 52.07 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3729,7 +3746,7 @@
 			)
 		)
 		(property "Footprint" "NUCLEO-F446RE:MODULE_NUCLEO-F446RE_without_arduino"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3741,7 +3758,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3752,7 +3769,7 @@
 			)
 		)
 		(property "Description" "STM32F446RE, mbed-Enabled Development Nucleo-64 STM32F4 ARM® Cortex®-M4 MCU 32-Bit Embedded Evaluation Board"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3764,7 +3781,7 @@
 			)
 		)
 		(property "MF" "STMicroelectronics"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3776,7 +3793,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3788,7 +3805,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3800,7 +3817,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3812,7 +3829,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/NUCLEO-F446RE/STMicroelectronics/view-part/?ref=eda"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3824,7 +3841,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3836,7 +3853,7 @@
 			)
 		)
 		(property "PARTREV" "13"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +3865,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/NUCLEO-F446RE/STMicroelectronics/view-part/?ref=snap"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3860,7 +3877,7 @@
 			)
 		)
 		(property "MP" "NUCLEO-F446RE"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3872,7 +3889,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3884,7 +3901,7 @@
 			)
 		)
 		(property "MANUFACTURER" "STMicroelectronics"
-			(at 104.14 95.25 0)
+			(at 52.07 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4203,7 +4220,7 @@
 	)
 	(symbol
 		(lib_id "NUCLEO-F446RE:NUCLEO-F446RE")
-		(at 173.99 92.71 0)
+		(at 119.38 57.15 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4214,7 +4231,7 @@
 		(fields_autoplaced yes)
 		(uuid "6e61fd96-a238-46cc-9e75-0cd869763dd1")
 		(property "Reference" "U1"
-			(at 173.99 49.53 0)
+			(at 119.38 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4224,7 +4241,7 @@
 			)
 		)
 		(property "Value" "NUCLEO-F446RE"
-			(at 173.99 52.07 0)
+			(at 119.38 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4234,7 +4251,7 @@
 			)
 		)
 		(property "Footprint" "NUCLEO-F446RE:MODULE_NUCLEO-F446RE_without_arduino"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4246,7 +4263,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4257,7 +4274,7 @@
 			)
 		)
 		(property "Description" "STM32F446RE, mbed-Enabled Development Nucleo-64 STM32F4 ARM® Cortex®-M4 MCU 32-Bit Embedded Evaluation Board"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4269,7 +4286,7 @@
 			)
 		)
 		(property "MF" "STMicroelectronics"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4281,7 +4298,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4293,7 +4310,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4305,7 +4322,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4317,7 +4334,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/NUCLEO-F446RE/STMicroelectronics/view-part/?ref=eda"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4329,7 +4346,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4341,7 +4358,7 @@
 			)
 		)
 		(property "PARTREV" "13"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4353,7 +4370,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/NUCLEO-F446RE/STMicroelectronics/view-part/?ref=snap"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4365,7 +4382,7 @@
 			)
 		)
 		(property "MP" "NUCLEO-F446RE"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4377,7 +4394,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4389,7 +4406,7 @@
 			)
 		)
 		(property "MANUFACTURER" "STMicroelectronics"
-			(at 173.99 92.71 0)
+			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4708,7 +4725,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 129.54 49.53 0)
+		(at 77.47 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4719,7 +4736,7 @@
 		(fields_autoplaced yes)
 		(uuid "966049e7-a79a-4c3f-bbd2-a6ff46e30b30")
 		(property "Reference" "#PWR010"
-			(at 129.54 53.34 0)
+			(at 77.47 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4730,7 +4747,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 129.54 44.45 0)
+			(at 77.47 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4740,7 +4757,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 49.53 0)
+			(at 77.47 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4751,7 +4768,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 49.53 0)
+			(at 77.47 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4762,7 +4779,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 129.54 49.53 0)
+			(at 77.47 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4786,7 +4803,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 132.08 57.15 0)
+		(at 80.01 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4796,7 +4813,7 @@
 		(dnp no)
 		(uuid "99ce8a23-eea8-4d0d-b399-c43524531392")
 		(property "Reference" "#PWR019"
-			(at 132.08 60.96 0)
+			(at 80.01 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4807,7 +4824,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 132.08 53.594 0)
+			(at 80.01 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4817,7 +4834,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 57.15 0)
+			(at 80.01 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4828,7 +4845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 57.15 0)
+			(at 80.01 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4839,7 +4856,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 132.08 57.15 0)
+			(at 80.01 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4863,7 +4880,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 194.31 133.35 0)
+		(at 139.7 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4873,7 +4890,7 @@
 		(dnp no)
 		(uuid "b73b2430-f41b-4d86-b0b9-3267b59c1895")
 		(property "Reference" "#PWR023"
-			(at 194.31 139.7 0)
+			(at 139.7 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4884,7 +4901,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 194.31 136.906 0)
+			(at 139.7 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4894,7 +4911,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 133.35 0)
+			(at 139.7 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4905,7 +4922,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 133.35 0)
+			(at 139.7 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4916,7 +4933,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 194.31 133.35 0)
+			(at 139.7 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4940,7 +4957,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 132.08 58.42 270)
+		(at 80.01 34.29 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4951,7 +4968,7 @@
 		(fields_autoplaced yes)
 		(uuid "bea1b131-7cbd-4dcd-aeb2-557c9866969a")
 		(property "Reference" "#FLG04"
-			(at 133.985 58.42 0)
+			(at 81.915 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4962,7 +4979,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 135.89 58.4199 90)
+			(at 83.82 34.2899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4973,7 +4990,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 58.42 0)
+			(at 80.01 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4984,7 +5001,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 58.42 0)
+			(at 80.01 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4995,7 +5012,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 132.08 58.42 0)
+			(at 80.01 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5019,7 +5036,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 138.43 0)
+		(at 77.47 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5029,7 +5046,7 @@
 		(dnp no)
 		(uuid "f8999007-2c48-46dc-b255-823aa6c9456c")
 		(property "Reference" "#PWR021"
-			(at 129.54 144.78 0)
+			(at 77.47 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5040,7 +5057,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 141.986 0)
+			(at 77.47 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5050,7 +5067,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 138.43 0)
+			(at 77.47 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5061,7 +5078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 138.43 0)
+			(at 77.47 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5072,7 +5089,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 138.43 0)
+			(at 77.47 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
