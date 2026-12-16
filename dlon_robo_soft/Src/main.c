@@ -20,6 +20,7 @@
 #include "main.h"
 #include "spi.h"
 #include "tim.h"
+#include "usart.h"
 #include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
@@ -30,7 +31,7 @@
 
 #ifdef DEBUG
 #include "debug.h"
-#endif // DEBUG
+#endif
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -97,10 +98,14 @@ int main(void)
   MX_GPIO_Init();
   MX_SPI2_Init();
   MX_TIM2_Init();
+  MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
+  motors_init();
   uint8_t nrf_init_ok = nrf_rx_init();
-  vec2_t v;
+  vec2_t v = {0};
+
+  setvbuf(stdout, NULL, _IONBF, 0);
 
   /* USER CODE END 2 */
 
@@ -115,9 +120,12 @@ int main(void)
   while (1)
   {
 	if (nrf_init_ok && nrf_irq_take()) {
-	#ifdef DEBUG
-		debug_nrf_loop(&v);
-	#endif
+		if (nrf_read_latest(&v)) {
+			printf("x=%ld y=%ld\r\n", (long)v.x, (long)v.y);
+			#ifdef DEBUG
+				debug_nrf_loop(&v);
+			#endif
+		}
 	}
 
 	motors_test_sequence();

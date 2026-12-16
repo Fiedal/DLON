@@ -1,5 +1,8 @@
 #include "nrf.h"
 #include <string.h>
+#ifdef DEBUG
+#include <stdio.h>
+#endif
 
 extern SPI_HandleTypeDef hspi2;
 
@@ -24,6 +27,8 @@ extern SPI_HandleTypeDef hspi2;
 #define REG_RX_ADDR_P0 0x0A
 #define REG_RX_PW_P0 0x11
 #define REG_FIFO_STATUS 0x17
+#define REG_DYNPD 0x1C
+#define REG_FEATURE 0x1D
 
 #define CFG_PRIM_RX (1 << 0)
 #define CFG_PWR_UP (1 << 1)
@@ -36,11 +41,21 @@ extern SPI_HandleTypeDef hspi2;
 
 static volatile uint8_t irq_flag;
 
+#ifdef DEBUG
+static volatile uint8_t dbg_spi_err;
+#endif
+
 static HAL_StatusTypeDef xfer(const uint8_t *tx, uint8_t *rx, uint16_t len)
 {
 	CSN_LOW();
 	HAL_StatusTypeDef s = HAL_SPI_TransmitReceive(&hspi2, (uint8_t *) tx, rx, len, 10);
 	CSN_HIGH();
+	if (s != HAL_OK) {
+		#ifdef DEBUG
+		dbg_spi_err++;
+		#endif
+		HAL_SPI_Abort(&hspi2);
+	}
 	return s;
 }
 
@@ -86,15 +101,17 @@ bool nrf_rx_init(void)
     CSN_HIGH();
     HAL_Delay(100);
 
-    write_reg(REG_EN_AA, 0x01);
+    write_reg(REG_EN_AA, 0x00);
     write_reg(REG_EN_RXADDR, 0x01);
     write_reg(REG_SETUP_AW, 0x03);
-    write_reg(REG_RF_CH, 76);
+    write_reg(REG_RF_CH, NRF_CHANNEL);
     write_reg(REG_RF_SETUP, 0x06);
     write_buf(REG_RX_ADDR_P0, addr, 5);
     write_reg(REG_RX_PW_P0, NRF_PAYLOAD_LEN);
+    write_reg(REG_DYNPD, 0x00);
+    write_reg(REG_FEATURE, 0x00);
 
-    if (read_reg(REG_RF_CH) != 76) {
+    if (read_reg(REG_RF_CH) != NRF_CHANNEL) {
         return false;
     }
 

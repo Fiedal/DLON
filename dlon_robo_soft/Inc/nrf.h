@@ -8,10 +8,11 @@
 #define NRF_PAYLOAD_LEN 8
 #define NRF_IRQ_GPIO_Port IT_RADIO_GPIO_Port
 #define NRF_IRQ_Pin 	  IT_RADIO_Pin
+#define NRF_CHANNEL 52
 
 typedef struct {
-	float x;
-	float y;
+	uint32_t x;
+	uint32_t y;
 } vec2_t;
 
 bool nrf_rx_init(void);
