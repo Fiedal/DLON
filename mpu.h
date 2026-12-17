@@ -4,6 +4,16 @@
 #include "pico/stdlib.h"
 #include "hardware/i2c.h"
 
+#define mpu_i2c_addr 0x68
+
+#define mpu_PWR_MGMT_1 0x6B
+#define mpu_PWR_MGMT_2 0x6C
+#define mpu_SMPLRT_DIV 0x19
+#define mpu_CONFIG 0x1A
+#define mpu_GYRO_CONFIG 0x1B
+#define mpu_ACCEL_CONFIG 0x1C
+#define mpu_INT_ENABLE 0x38
+
 void mpu6050_setup();
 void mpu6050_read(int16_t accel[3], int16_t gyro[3]);
 
