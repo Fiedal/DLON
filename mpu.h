@@ -3,6 +3,9 @@
 
 #include "pico/stdlib.h"
 #include "hardware/i2c.h"
+#include "hardware/gpio.h"
+
+#define mpu_INT_PIN 15
 
 #define mpu_i2c_addr 0x68
 
@@ -12,7 +15,11 @@
 #define mpu_CONFIG 0x1A
 #define mpu_GYRO_CONFIG 0x1B
 #define mpu_ACCEL_CONFIG 0x1C
+#define mpu_INT_PIN_CFG 0x37
 #define mpu_INT_ENABLE 0x38
+
+extern volatile int64_t sample_us;
+extern volatile bool sample_ready;
 
 void mpu6050_setup();
 void mpu6050_read(int16_t accel[3], int16_t gyro[3]);
