@@ -21,6 +21,7 @@ void mpu6050_init() {
   gpio_pull_up(PICO_DEFAULT_I2C_SDA_PIN);
   gpio_pull_up(PICO_DEFAULT_I2C_SCL_PIN);
 
+  sleep_ms(10);
   mpu6050_reset();
 }
 
@@ -56,7 +57,7 @@ void mpu6050_reset() {
   i2c_write_blocking(i2c_default, mpu_i2c_addr, buf, 2, false); 
 }
 
-bool mpu6050_read(int16_t accel[3], int16_t gyro[2]) {
+bool mpu6050_read(int16_t accel[3], int16_t gyro[3]) {
   uint8_t buffer_accel[6];
   uint8_t buffer_gyro[6];
   int ret;
@@ -71,7 +72,7 @@ bool mpu6050_read(int16_t accel[3], int16_t gyro[2]) {
   // read gyro
   addr = 0x43;
   i2c_write_blocking(i2c_default, mpu_i2c_addr, &addr, 1, true);
-  i2c_read_timeout_us(i2c_default, mpu_i2c_addr, buffer_gyro, 6, false, mpu_timeout_us);
+  ret = i2c_read_timeout_us(i2c_default, mpu_i2c_addr, buffer_gyro, 6, false, mpu_timeout_us);
   if(ret != 6)
     return 1;
 

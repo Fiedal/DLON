@@ -26,7 +26,7 @@ extern volatile bool sample_ready;
 
 void mpu6050_init();
 void mpu6050_reset();
-bool mpu6050_read(int16_t accel[3], int16_t gyro[2]);
+bool mpu6050_read(int16_t accel[3], int16_t gyro[3]);
 
 #endif /* MPU_H */
 

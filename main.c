@@ -16,14 +16,13 @@ int main() {
   stdio_init_all();
   mpu6050_init();
 
-  int16_t acceleration[3], gyro[2];
+  int16_t acceleration[3], gyro[3];
   int64_t last_sample_us = 0;
   float accel_rad[2];
   int64_t dt;
 
   int64_t loop_start;
   bool error=false;
-  uint faults=0;
 
   while (1) {
     if(error) {
@@ -54,7 +53,7 @@ int main() {
 
       accel_to_pich_roll(acceleration, accel_rad);
 
-      printf("%u Acc. pich = %10f, roll = %10f", faults, accel_rad[0] * 57.2957795f, accel_rad[1] * 57.2957795f);
+      printf("Acc. pich = %10f, roll = %10f", accel_rad[0] * 57.2957795f, accel_rad[1] * 57.2957795f);
       printf("Gyro. X = %10d, Y = %10d\r", gyro[0], gyro[1]);
 
       loop_start = time_us_64();
