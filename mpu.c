@@ -8,20 +8,23 @@ static void mpu_int_isr(uint gpio, uint32_t events) {
   sample_ready = true;
 }
 
-void mpu6050_setup() {
+void mpu6050_init() {
   // interrupt setup 
   gpio_init(mpu_INT_PIN);
   gpio_set_dir(mpu_INT_PIN, GPIO_IN);
   gpio_set_irq_enabled_with_callback(mpu_INT_PIN, GPIO_IRQ_EDGE_RISE, true, mpu_int_isr);
 
-  // mpu-6050 setup
+  // i2c setup
   i2c_init(i2c_default, 400 * 1000);
   gpio_set_function(PICO_DEFAULT_I2C_SDA_PIN, GPIO_FUNC_I2C);
   gpio_set_function(PICO_DEFAULT_I2C_SCL_PIN, GPIO_FUNC_I2C);
   gpio_pull_up(PICO_DEFAULT_I2C_SDA_PIN);
   gpio_pull_up(PICO_DEFAULT_I2C_SCL_PIN);
 
-  // Reset
+  mpu6050_reset();
+}
+
+void mpu6050_reset() {
   uint8_t buf[] = {mpu_PWR_MGMT_1, 0x80};
   i2c_write_blocking(i2c_default, mpu_i2c_addr, buf, 2, false);
   sleep_ms(100);
@@ -53,19 +56,24 @@ void mpu6050_setup() {
   i2c_write_blocking(i2c_default, mpu_i2c_addr, buf, 2, false); 
 }
 
-void mpu6050_read(int16_t accel[3], int16_t gyro[3]) {
+bool mpu6050_read(int16_t accel[3], int16_t gyro[2]) {
   uint8_t buffer_accel[6];
   uint8_t buffer_gyro[6];
+  int ret;
 
   // read accel
-  uint8_t val = 0x3B;
-  i2c_write_blocking(i2c_default, mpu_i2c_addr, &val, 1, true);
-  i2c_read_blocking(i2c_default, mpu_i2c_addr, buffer_accel, 6, true);
+  uint8_t addr = 0x3B;
+  i2c_write_blocking(i2c_default, mpu_i2c_addr, &addr, 1, true);
+  ret = i2c_read_timeout_us(i2c_default, mpu_i2c_addr, buffer_accel, 6, true, mpu_timeout_us);
+  if(ret != 6)
+    return 1;
 
   // read gyro
-  val = 0x43;
-  i2c_write_blocking(i2c_default, mpu_i2c_addr, &val, 1, true);
-  i2c_read_blocking(i2c_default, mpu_i2c_addr, buffer_gyro, 6, false);
+  addr = 0x43;
+  i2c_write_blocking(i2c_default, mpu_i2c_addr, &addr, 1, true);
+  i2c_read_timeout_us(i2c_default, mpu_i2c_addr, buffer_gyro, 6, false, mpu_timeout_us);
+  if(ret != 6)
+    return 1;
 
   for (int i = 0; i < 3; i++) {
     accel[i] = (buffer_accel[i * 2] << 8 | buffer_accel[(i * 2) + 1]);
@@ -75,4 +83,5 @@ void mpu6050_read(int16_t accel[3], int16_t gyro[3]) {
     gyro[i] = (buffer_gyro[i * 2] << 8 | buffer_gyro[(i * 2) + 1]);;
   }
 
+  return 0;
 }

@@ -8,6 +8,7 @@
 #define mpu_INT_PIN 15
 
 #define mpu_i2c_addr 0x68
+#define mpu_timeout_us 500
 
 #define mpu_PWR_MGMT_1 0x6B
 #define mpu_PWR_MGMT_2 0x6C
@@ -18,11 +19,14 @@
 #define mpu_INT_PIN_CFG 0x37
 #define mpu_INT_ENABLE 0x38
 
+#define mpu_ACCEL_LSB_PER_G 16384.0f
+
 extern volatile int64_t sample_us;
 extern volatile bool sample_ready;
 
-void mpu6050_setup();
-void mpu6050_read(int16_t accel[3], int16_t gyro[3]);
+void mpu6050_init();
+void mpu6050_reset();
+bool mpu6050_read(int16_t accel[3], int16_t gyro[2]);
 
 #endif /* MPU_H */
 
