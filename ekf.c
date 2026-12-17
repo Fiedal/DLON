@@ -23,7 +23,12 @@ void gyro_to_rad_per_s(const int16_t gyro[3], float state[2]) {
 /* F = [ 1 -dt
          0  1 ]
 */
-static inline void predict_covariance(struct kalman* k, float dt_s) {
+void predict(struct kalman* k, float gyro, float dt_s) {
+  k->angle += (gyro - k->bias) * dt_s;
+
+  k->Q_angle = k->measured_gyro_var * dt_s * dt_s;
+  k->Q_bias = k->measured_gyro_bias * k->measured_gyro_bias * dt_s;
+
   const float a = M2(k->P, 0, 0);
   const float b = M2(k->P, 0, 1);
   const float c = M2(k->P, 1, 0);
@@ -33,15 +38,6 @@ static inline void predict_covariance(struct kalman* k, float dt_s) {
   M2(k->P, 0, 1) = b - dt_s * d;
   M2(k->P, 1, 0) = c - dt_s * d;
   M2(k->P, 1, 1) = d + k->Q_bias;
-}
-
-void predict(struct kalman* k, float gyro, float dt_s) {
-  k->angle += (gyro - k->bias) * dt_s;
-
-  k->Q_angle = k->measured_gyro_var * dt_s * dt_s;
-  k->Q_bias = k->measured_gyro_bias * k->measured_gyro_bias * dt_s;
-
-  predict_covariance(k, dt_s);
 }
 
 void update(struct kalman* k, float meas_angle) {
