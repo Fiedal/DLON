@@ -8,6 +8,7 @@ pico_sdk_init()
 
 add_executable(rekawica
         mpu.c
+        ekf.c
         main.c
         )
 

@@ -1,16 +1,7 @@
 #include <stdio.h>
-#include <math.h>
 
 #include "mpu.h"
-
-void accel_to_pich_roll(int16_t accel[3], float pich_roll_rad[2]) {
-  float ax = accel[0] / mpu_ACCEL_LSB_PER_G;
-  float ay = accel[1] / mpu_ACCEL_LSB_PER_G;
-  float az = accel[2] / mpu_ACCEL_LSB_PER_G;
-
-  pich_roll_rad[0] = atan2f(ax, az);
-  pich_roll_rad[1] = atan2f(ay, az);
-}
+#include "ekf.h"
 
 int main() {
   stdio_init_all();
@@ -19,6 +10,7 @@ int main() {
   int16_t acceleration[3], gyro[3];
   int64_t last_sample_us = 0;
   float accel_rad[2];
+  float gyro_rad_ps[2];
   int64_t dt;
 
   int64_t loop_start;
@@ -51,10 +43,11 @@ int main() {
         continue;
       }
 
-      accel_to_pich_roll(acceleration, accel_rad);
+      accel_to_rad(acceleration, accel_rad);
+      gyro_to_rad_per_s(gyro, gyro_rad_ps);
 
-      printf("Acc. pich = %10f, roll = %10f", accel_rad[0] * 57.2957795f, accel_rad[1] * 57.2957795f);
-      printf("Gyro. X = %10d, Y = %10d\r", gyro[0], gyro[1]);
+      printf("Acc. pitch = %10f, roll = %10f", rad_to_deg(PITCH(accel_rad)), rad_to_deg(ROLL(accel_rad)));
+      printf("Gyro. pitch = %10f, roll = %10f\r", rad_to_deg(PITCH(gyro_rad_ps)), rad_to_deg(ROLL(gyro_rad_ps)));
 
       loop_start = time_us_64();
     }

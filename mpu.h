@@ -20,6 +20,7 @@
 #define mpu_INT_ENABLE 0x38
 
 #define mpu_ACCEL_LSB_PER_G 16384.0f
+#define mpu_GYRO_LSB_PER_DPS 32.8f
 
 extern volatile int64_t sample_us;
 extern volatile bool sample_ready;
